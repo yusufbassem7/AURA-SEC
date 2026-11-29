@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HERO BANNER / LOGO PLACEHOLDER -->
-<img src="./assets/banner.png" alt="AURA-Sec Banner" width="100%" />
+<!-- HERO LOGO BANNER -->
+<img src="./assets/banner.jpg" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="100%" />
 
 # 🛡️ AURA-Sec
 ### **Autonomous Multi-Agent DevSecOps & Auto-Remediation Copilot**
@@ -14,7 +14,7 @@
 [![Team](https://img.shields.io/badge/Team-AURA--Sec_Team-10B981?style=for-the-badge)](https://github.com/yusufbassem7/AURA-SEC)
 [![License](https://img.shields.io/badge/License-All_Rights_Reserved-DC2626?style=for-the-badge)](https://github.com/yusufbassem7/AURA-SEC)
 
-[Overview](#-overview) • [Live Demo](#-live-demo-video) • [4-Agent Architecture](#-4-agent-autonomous-architecture) • [Key Features](#-key-features) • [Screenshots](#-interface-showcase) • [Team](#-aura-sec-team)
+[Overview](#-overview) • [Live Demo](#-live-demo-video) • [Workspace Preview](#-command-workspace) • [4-Agent Architecture](#-4-agent-autonomous-architecture) • [Key Features](#-key-features) • [Team](#-aura-sec-team)
 
 </div>
 
@@ -34,11 +34,19 @@
 
 ## 🎥 Live Demo Video
 
-> **Tip for Repository Owner:** Drag and drop your recorded `.mp4` screen capture (45–60s) directly into the GitHub `README.md` web editor—GitHub will automatically host it and generate an embedded video player link!
+<div align="center">
+  <!-- Drag and drop video_1.mp4 directly here in GitHub's README editor to auto-embed the video player -->
+  <video src="https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_UPLOADED_VIDEO_LINK.mp4" controls width="100%"></video>
+</div>
+
+---
+
+## 🖥️ Command Workspace
 
 <div align="center">
-  <!-- Replace the link below by dragging & dropping your .mp4 video directly into GitHub's README editor -->
-  <video src="https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_DEMO_VIDEO.mp4" controls width="100%"></video>
+  <img src="./assets/workspace.jpg" alt="AURA-Sec Command Workspace" width="95%" />
+  <br/>
+  <sub><i>AURA-Sec Unified Omnibox Workspace supporting Raw Code Snippets, .ZIP Archives, and Live Target URLs</i></sub>
 </div>
 
 ---
@@ -77,40 +85,6 @@ flowchart LR
 
 ---
 
-## 📸 Interface Showcase
-
-> **How to add your screenshots:** Create an `assets/` folder in your repository and upload your screenshots with the filenames below (or drag & drop images directly into GitHub's editor).
-
-<div align="center">
-
-### 1. Command Workspace & 4-Agent Live Telemetry
-<img src="./assets/01-hero-workspace.png" alt="AURA-Sec Workspace" width="90%" />
-
-<br/>
-
-### 2. Deduplicated Findings & Source-to-Sink Traces
-<img src="./assets/02-audit-findings.png" alt="Audit Findings" width="90%" />
-
-<br/>
-
-### 3. Interactive Blast Radius Graph & Surgical Unified Diff
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>Attack Path & Blast Radius</b><br/>
-      <img src="./assets/03-blast-radius.png" alt="Blast Radius Graph" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>Surgical Patch & Sandbox QA</b><br/>
-      <img src="./assets/04-surgical-diff.png" alt="Unified Diff" width="100%" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technologies |
@@ -124,18 +98,18 @@ flowchart LR
 
 ## 👥 AURA-Sec Team
 
-Developed and engineered by **AURA-Sec Team**:
+Engineered and developed by **AURA-Sec Team**:
 
-* **Yusuf (يوسف)**
-* **Tulay (تولاي)**
-* **Sidra (سدرة)**
-* **Obai (اوبي)**
+* **Yusuf**
+* **Tulay**
+* **Sidra**
+* **Obay**
 
 ---
 
 ## 🔒 Intellectual Property & Usage Notice
 
-**All Rights Reserved © 2026 AURA-Sec Team (Yusuf, Tulay, Sidra, Obai)**
+**All Rights Reserved © 2026 AURA-Sec Team (Yusuf, Tulay, Sidra, Obay)**
 
 This repository serves as an architectural showcase and documentation portal for **AURA-Sec**. The proprietary multi-agent orchestration engine, remediation rulesets, and backend source code are maintained in a private repository. Unauthorized reproduction, reverse engineering, or commercial distribution is strictly prohibited.
 
@@ -143,5 +117,5 @@ This repository serves as an architectural showcase and documentation portal for
 
 <div align="center">
   <b>Built with precision for Autonomous DevSecOps & Cyber Defense</b><br/>
-  <sub>Developed by <b>AURA-Sec Team</b> — Yusuf • Tulay • Sidra • Obai</sub>
+  <sub>Developed by <b>AURA-Sec Team</b> — Yusuf • Tulay • Sidra • Obay</sub>
 </div>
