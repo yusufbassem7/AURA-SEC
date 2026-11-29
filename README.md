@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="100%" />
+<img src="./assets/banner.png" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="100%" />
 
 <br/>
 
@@ -42,7 +42,7 @@
 ## ✦ Workspace Preview
 
 <div align="center">
-  <img src="./assets/workspace.jpg" alt="AURA-Sec Command Workspace" width="95%" />
+  <img src="./assets/workspace.png" alt="AURA-Sec Command Workspace" width="95%" />
 </div>
 
 ---
