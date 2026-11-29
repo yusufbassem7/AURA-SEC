@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="360" />
+<img src="./assets/banner.png" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="400" />
 
 <br/>
 
