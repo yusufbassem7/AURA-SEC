@@ -1,119 +1,53 @@
 <div align="center">
 
-<!-- ANIMATED OBSIDIAN & GOLD COSMIC STARFIELD HERO -->
-<img src="./assets/aura-cosmic-hero.svg" alt="AURA-Sec Animated Cosmic Starfield Banner" width="100%" />
+<img src="./assets/banner.jpg" alt="AURA-Sec — Autonomous Cyber Defense & Self-Healing Copilot" width="100%" />
 
 <br/>
 
-<!-- ANIMATED GOLD TYPING TEXT -->
-<a href="https://github.com/yusufbassem7/AURA-SEC">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=EAB308&center=true&vCenter=true&width=820&lines=4-Agent+Autonomous+Security+Pipeline;SAST+%2B+DAST+Hybrid+Vulnerability+Detection;Interactive+Attack+Path+%26+Blast+Radius+Graph;Surgical+Auto-Remediation+%26+Air-Gapped+Docker+QA" alt="AURA-Sec Animated Capabilities" />
+<a href="https://yusufbassem7.github.io/AURA-SEC/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=EAB308&center=true&vCenter=true&width=800&lines=4-Agent+Autonomous+Security+Pipeline;SAST+%2B+DAST+Hybrid+Vulnerability+Engine;Interactive+Attack+Path+%26+Blast+Radius+Graph;Surgical+Auto-Remediation+%26+Air-Gapped+Docker+QA" alt="AURA-Sec Typing Animation" />
 </a>
 
 <br/>
 
-<!-- OBSIDIAN & GOLD BADGES -->
-[![Architecture](https://img.shields.io/badge/ARCHITECTURE-4--AGENT_LANGGRAPH-09090B?style=for-the-badge&logo=python&logoColor=EAB308&labelColor=18181B)](https://github.com/yusufbassem7/AURA-SEC)
-[![Engine](https://img.shields.io/badge/ENGINE-SAST_%2B_DAST_HYBRID-09090B?style=for-the-badge&logo=shield&logoColor=EAB308&labelColor=18181B)](https://github.com/yusufbassem7/AURA-SEC)
-[![Sandbox](https://img.shields.io/badge/QA_SANDBOX-DOCKER_ISOLATED-09090B?style=for-the-badge&logo=docker&logoColor=EAB308&labelColor=18181B)](https://github.com/yusufbassem7/AURA-SEC)
-[![Team](https://img.shields.io/badge/TEAM-AURA--SEC_TEAM-09090B?style=for-the-badge&logo=github&logoColor=EAB308&labelColor=18181B)](https://github.com/yusufbassem7/AURA-SEC)
-[![License](https://img.shields.io/badge/LICENSE-ALL_RIGHTS_RESERVED-78350F?style=for-the-badge&labelColor=09090B)](https://github.com/yusufbassem7/AURA-SEC)
+[![Launch Live Showcase](https://img.shields.io/badge/🌌_LAUNCH_INTERACTIVE_SHOWCASE-OPEN_PORTAL-EAB308?style=for-the-badge&labelColor=09090B)](https://yusufbassem7.github.io/AURA-SEC/)
 
-<br/>
-
-**[Overview](#-overview) &nbsp;•&nbsp; [Live Demo Video](#-live-demo-video) &nbsp;•&nbsp; [Showcase](#-platform-showcase) &nbsp;•&nbsp; [4-Agent Architecture](#-4-agent-autonomous-architecture) &nbsp;•&nbsp; [Key Features](#-key-features) &nbsp;•&nbsp; [Team](#-aura-sec-team)**
+[![Architecture](https://img.shields.io/badge/ARCHITECTURE-4--AGENT_LANGGRAPH-09090B?style=for-the-badge&logo=python&logoColor=EAB308&labelColor=18181B)](https://yusufbassem7.github.io/AURA-SEC/)
+[![Engine](https://img.shields.io/badge/ENGINE-SAST_%2B_DAST_HYBRID-09090B?style=for-the-badge&logo=shield&logoColor=EAB308&labelColor=18181B)](https://yusufbassem7.github.io/AURA-SEC/)
+[![Sandbox](https://img.shields.io/badge/QA_SANDBOX-DOCKER_ISOLATED-09090B?style=for-the-badge&logo=docker&logoColor=EAB308&labelColor=18181B)](https://yusufbassem7.github.io/AURA-SEC/)
+[![License](https://img.shields.io/badge/LICENSE-ALL_RIGHTS_RESERVED-78350F?style=for-the-badge&labelColor=09090B)](https://yusufbassem7.github.io/AURA-SEC/)
 
 </div>
+
+---
+
+## ✦ Interactive Showcase Portal
+
+👉 **Experience the full Obsidian & Gold animated showcase (with Live Demo Video & Interactive UI Preview):**  
+**[https://yusufbassem7.github.io/AURA-SEC/](https://yusufbassem7.github.io/AURA-SEC/)**
 
 ---
 
 ## ✦ Overview
 
-> **AURA-Sec** is an autonomous, multi-agent cybersecurity platform engineered to operate as an **Automated Security Engineer** inside an **Obsidian & Gold** command interface.
+**AURA-Sec** is an autonomous 4-agent cybersecurity platform built to operate as an **Automated Security Engineer**:
 
-Unlike traditional scanners that overwhelm developers with noisy, unverified vulnerability reports, **AURA-Sec** executes an end-to-end self-healing security lifecycle:
-
-1. **Ingests** raw code snippets, full `.zip` project archives, or live deployed `https://` URLs.
-2. **Audits** source code (**SAST**) and live web applications (**DAST**) with smart finding deduplication.
-3. **Maps** exploitability and lateral movement paths via an interactive **Blast Radius Graph**.
-4. **Patches** vulnerabilities surgically without breaking core application logic.
-5. **Verifies** every patch inside an isolated, network-disabled **Docker Sandbox (`--network=none`)** before packaging a ready-to-deploy `.zip` archive.
+1. **Agent 01 — Guardrail & Smart Router:** Classifies inputs (`Code Snippets`, `.ZIP Archives`, `Live URLs`, or chat) with built-in SSRF & Zip-Slip defense.
+2. **Agent 02 — Deep Security Auditor (SAST + DAST):** Combines Semgrep + AST taint analysis with Playwright headless browser auditing and zero-noise deduplication.
+3. **Agent 03 — Attack Path & Blast Radius Mapper:** Maps exploitability, privilege escalation paths, and CIA Triad impact scores.
+4. **Agent 04 — Surgical Auto-Remediation & Docker QA:** Generates verified security patches tested inside an isolated, network-disabled **Docker Sandbox (`--network=none`)**.
 
 ---
 
-## ✦ Live Demo Video
+## ✦ Workspace Preview
 
 <div align="center">
-  <!-- Drag and drop your .mp4 video directly here in GitHub's README editor to auto-embed the video player -->
-  <video src="https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_UPLOADED_VIDEO_LINK.mp4" controls width="100%"></video>
+  <img src="./assets/workspace.jpg" alt="AURA-Sec Command Workspace" width="95%" />
 </div>
-
----
-
-## ✦ Platform Showcase
-
-<div align="center">
-
-### 1. Brand Identity
-![AURA-Sec Brand Identity](./assets/banner.jpg)
-
-<br/>
-
-### 2. Command Workspace
-![AURA-Sec Command Workspace](./assets/workspace.jpg)
-
-</div>
-
----
-
-## ✦ 4-Agent Autonomous Architecture
-
-AURA-Sec orchestrates four specialized AI agents via **LangGraph**, streaming real-time telemetry to the workspace over **Server-Sent Events (SSE)**:
-
-```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'primaryColor': '#18181B', 'primaryTextColor': '#FDE08D', 'primaryBorderColor': '#EAB308', 'lineColor': '#EAB308', 'secondaryColor': '#09090B', 'tertiaryColor': '#27272A'}}}%%
-flowchart LR
-    Input([Code / .ZIP / Live URL]) --> A1[🛡️ Agent 1: Guardrail & Smart Router]
-    A1 -->|Security Audit| A2[🔍 Agent 2: Deep SAST & DAST Auditor]
-    A1 -->|Conversational Query| Chat([💬 Multilingual Security Copilot])
-    A2 -->|Deduplicated Findings| A3[🕸️ Agent 3: Attack Path & Blast Radius]
-    A3 -->|Exploit Graph + CIA Score| A4[🔧 Agent 4: Surgical Patcher & Docker QA]
-    A4 -->|Verified Fix| Output([📦 Patched .ZIP + Unified Diff])
-```
-
-| Stage | Agent | Core Responsibilities |
-| :---: | :--- | :--- |
-| **`01`** | **Guardrail & Smart Router** | Classifies input intent (`RAW_SNIPPET`, `ZIP_ARCHIVE`, `TARGET_URL`, or chat), blocks SSRF internal IP probes, and prevents Zip-Slip path traversal attacks. |
-| **`02`** | **Deep Security Auditor** | Combines **Semgrep + AST taint analysis** (SQLi, Command Injection, Path Traversal, XSS) with **Headless Chromium DAST** (HTTP security headers, cookies, DOM sinks, WAF detection) + smart deduplication. |
-| **`03`** | **Attack Path Mapper** | Transforms flat findings into an interactive **React Flow Blast Radius Graph**, illustrating entry points, privilege escalation edges, and CIA Triad impact scores. |
-| **`04`** | **Auto-Remediation & QA** | Applies deterministic AST rules + proprietary neural patching, validates syntax and test suites inside an isolated **Docker Sandbox (`--network=none`)**, and generates a side-by-side **Unified Diff**. |
-
----
-
-## ✦ Key Features
-
-- **🩹 Self-Healing Code Remediation:** Moves beyond passive alerts by generating verified, downloadable `.zip` patches with side-by-side Unified Diff inspection.
-- **🌐 Live DAST & Authenticated WAF Scanning:** Crawls deployed web apps using headless browsers and supports custom `Advanced / WAF Headers` for authorized testing behind Cloudflare/WAF.
-- **🧩 Zero-Noise Finding Deduplication:** Collapses overlapping SAST/AST alerts on identical lines into clean, prioritized findings with merged CWE references.
-- **🕸️ Interactive Blast Radius Visualization:** Visualizes how an attacker pivots from an entry point to critical assets.
-- **🔒 Air-Gapped Docker Sandbox QA:** Executes post-patch verification inside ephemeral, network-isolated containers (`--network=none`) with automatic host cleanup.
-
----
-
-## ✦ Tech Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Agent Orchestration** | `Python` • `LangGraph` • `Proprietary Multi-Agent Reasoning Engine` |
-| **Static & Dynamic Analysis** | `Semgrep` • `Python/JS AST Taint Engine` • `Playwright (Headless Chromium)` |
-| **Backend & Isolation** | `FastAPI` • `Server-Sent Events (SSE)` • `Docker Sandbox (--network=none)` |
-| **Frontend & Visualization** | `Next.js` • `React` • `TypeScript` • `Tailwind CSS` • `Framer Motion` • `React Flow` |
 
 ---
 
 ## ✦ AURA-Sec Team
-
-Engineered and developed by **AURA-Sec Team**:
 
 * **Yusuf**
 * **Tulay**
@@ -123,12 +57,6 @@ Engineered and developed by **AURA-Sec Team**:
 ---
 
 <div align="center">
-
-**All Rights Reserved © 2026 AURA-Sec Team (Yusuf, Tulay, Sidra, Obay)**  
-<sub>This repository serves as an architectural showcase and documentation portal for <b>AURA-Sec</b>. The proprietary multi-agent engine and backend source code are maintained in a private repository.</sub>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:78350F,100:EAB308&height=100&section=footer" width="100%" />
-
+  <b>All Rights Reserved © 2026 AURA-Sec Team (Yusuf, Tulay, Sidra, Obay)</b><br/>
+  <sub>This repository hosts the public showcase portal for AURA-Sec. The proprietary engine and backend source code are maintained privately.</sub>
 </div>
